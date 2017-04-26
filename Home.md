@@ -1,0 +1,1 @@
+vue bind class的 正确写法 v-bind:class="point === 0 ? 'mui-active' : ''"
